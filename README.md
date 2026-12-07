@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shweta-nasc/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shweta-nasc/LeetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3576-transform-array-to-all-equal-elements](https://github.com/Shweta-nasc/LeetCode/tree/master/3576-transform-array-to-all-equal-elements) |
+| [3668-restore-finishing-order](https://github.com/Shweta-nasc/LeetCode/tree/master/3668-restore-finishing-order) |
 | [3693-climbing-stairs-ii](https://github.com/Shweta-nasc/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shweta-nasc/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Shweta-nasc/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/Shweta-nasc/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Shweta-nasc/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shweta-nasc/LeetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3668-restore-finishing-order](https://github.com/Shweta-nasc/LeetCode/tree/master/3668-restore-finishing-order) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shweta-nasc/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Shweta-nasc/LeetCode/tree/master/3731-find-missing-elements) |
 ## Math
